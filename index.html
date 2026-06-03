@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho: O Agro é Forte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Agrinho <span>Sustentável</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="#sobre">Sobre o Agro</a></li>
+                    <li><a href="#pilares">Sustentabilidade</a></li>
+                    <li><a href="#quiz">Desafio</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="banner">
+        <h2>O Agro é Forte, o Futuro é Sustentável</h2>
+        <p>Descubra como a tecnologia e a preservação caminham juntas no campo.</p>
+    </section>
+
+    <section id="sobre" class="container secao">
+        <h2>O que é o Agrinho?</h2>
+        <p>O projeto Agrinho incentiva as novas gerações a entenderem a força do agronegócio aliada à preservação ambiental. O agro forte é aquele que alimenta o mundo hoje, garantindo os recursos para o amanhã através de práticas inteligentes.</p>
+    </section>
+
+    <section id="pilares" class="bg-claro">
+        <div class="container secao">
+            <h2>Práticas da Agricultura Sustentável</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Rotação de Culturas</h3>
+                    <p>Alternar as espécies plantadas na mesma área para manter o solo fértil e reduzir pragas.</p>
+                </div>
+                <div class="card">
+                    <h3>Uso da Tecnologia</h3>
+                    <p>Drones e sensores que evitam o desperdício de água e aplicam insumos apenas onde é necessário.</p>
+                </div>
+                <div class="card">
+                    <h3>Energia Limpa</h3>
+                    <p>Fazendas utilizando energia solar e reaproveitando resíduos orgânicos para gerar biogás.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quiz" class="container secao">
+        <h2>Teste seus Conhecimentos</h2>
+        <p>O agro sustentável protege o meio ambiente? Escolha a resposta certa:</p>
+        <div class="botoes-quiz">
+            <button onclick="verificarResposta(true)">Sim, com certeza!</button>
+            <button onclick="verificarResposta(false)">Não, o agro não preserva.</button>
+        </div>
+        <p id="resultado-quiz"></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Projeto Agrinho - Agro é Forte e Sustentável.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
